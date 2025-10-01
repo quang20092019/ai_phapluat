@@ -1,0 +1,9 @@
+# created by virtualenv automatically
+/bin/
+/log/
+/lib/
+/lib64/
+/Scripts/
+/Lib/
+/fine_tuned_legal_bge_m3/
+/checkpoints/
